@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AsyncOrderProcessing.Api/AsyncOrderProcessing.Api.csproj" />
+    <Project Path="src/AsyncOrderProcessing.Application/AsyncOrderProcessing.Application.csproj" />
+    <Project Path="src/AsyncOrderProcessing.Domain/AsyncOrderProcessing.Domain.csproj" />
+    <Project Path="src/AsyncOrderProcessing.Infrastructure/AsyncOrderProcessing.Infrastructure.csproj" />
+  </Folder>
+</Solution>

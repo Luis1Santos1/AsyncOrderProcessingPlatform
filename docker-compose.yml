@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: async-orders-postgres
+    environment:
+      POSTGRES_DB: async_orders
+      POSTGRES_USER: async_user
+      POSTGRES_PASSWORD: async_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+volumes:
+  postgres-data:
